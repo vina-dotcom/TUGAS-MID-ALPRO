@@ -1,0 +1,21 @@
+# NIM  : [ISI NIM ANDA]
+# Nama : [ISI NAMA ANDA]
+# Soal 4 - Antrean Konsultasi Mahasiswa
+
+
+def kelola_antrean(antrean, nama_baru, nama_prioritas):
+    antrean.append(nama_baru)            # tambah di belakang
+    antrean.insert(0, nama_prioritas)    # sisipkan di depan
+    dilayani = antrean.pop(0)            # layani orang pertama
+
+    print(f"Dilayani        : {dilayani}")
+    print(f"Sisa antrean    : {antrean}")
+    print(f"Jumlah tersisa  : {len(antrean)}")
+    print(f"Dua terdepan    : {antrean[:2]}")
+
+
+# Data uji
+print("=== Uji A ===")
+kelola_antrean(["Davina", "Wilda", "Olivia"], "Queen", "Rara")
+print("\n=== Uji B ===")
+kelola_antrean(["Amelia", "Diza", "Amanda"], "Esti", "Vanessa")
